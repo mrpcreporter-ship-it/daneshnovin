@@ -4,11 +4,12 @@
 @source "../manager.html";
 @source "../deputy.html";
 
+/* Teal Harmony palette shared by every page */
 @theme {
-  --color-ink: #073b3a;
-  --color-teal: #0f766e;
-  --color-aqua: #8bd3c7;
-  --color-mist: #eef6f4;
-  --color-paper: #f8fbfa;
-  --shadow-soft: 0 24px 70px rgba(4, 45, 43, .12);
+  --color-ink: #006064;
+  --color-teal: #00838F;
+  --color-aqua: #26C6DA;
+  --color-mist: #B2EBF2;
+  --color-paper: #E0F7FA;
+  --shadow-soft: 0 24px 70px rgba(0, 96, 100, .12);
 }
