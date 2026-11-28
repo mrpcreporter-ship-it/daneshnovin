@@ -4,12 +4,17 @@
 @source "../manager.html";
 @source "../deputy.html";
 
-/* Teal Harmony palette shared by every page */
+/* Exact Teal Harmony palette copied from Wdgroup17-daneshnovin */
 @theme {
-  --color-ink: #007C83;
-  --color-teal: #00838F;
-  --color-aqua: #26C6DA;
-  --color-mist: #B2EBF2;
+  --color-ice-white: #E0F7FA;
   --color-paper: #E0F7FA;
-  --shadow-soft: 0 24px 70px rgba(0, 131, 143, .12);
+  --color-light-cyan: #B2EBF2;
+  --color-mist: #B2EBF2;
+  --color-aqua: #4DD0E1;
+  --color-turquoise: #26C6DA;
+  --color-deep-teal: #00838F;
+  --color-teal: #00838F;
+  --color-dark-teal: #006064;
+  --color-ink: #006064;
+  --shadow-soft: 0 24px 70px rgba(0, 96, 100, .12);
 }
