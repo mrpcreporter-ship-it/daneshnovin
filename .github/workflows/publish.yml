@@ -20,18 +20,22 @@ jobs:
     steps:
       - name: دریافت کدها
         uses: actions/checkout@v4
+
       - name: آماده‌سازی صفحات
         uses: actions/configure-pages@v5
-          with:
-            enablement: true
+        with:
+          enablement: true
+
       - name: ساخت فایل CSS تیلویند
         run: |
           mkdir -p assets
           npx --yes @tailwindcss/cli@4.1.11 -i ./src/input.css -o ./assets/tailwind.css --minify
+
       - name: آماده‌سازی خروجی وب‌سایت
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
   deploy:
     environment:
       name: github-pages
