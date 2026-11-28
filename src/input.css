@@ -4,19 +4,41 @@
 @source "../manager.html";
 @source "../deputy.html";
 
-/* Exact Teal Harmony palette copied from Wdgroup17-daneshnovin */
+/* Teal Harmony — exact palette from Wdgroup17-daneshnovin */
+:root {
+  --ice-white: #E0F7FA;
+  --light-cyan: #B2EBF2;
+  --aqua: #4DD0E1;
+  --turquoise: #26C6DA;
+  --deep-teal: #00838F;
+  --dark-teal: #006064;
+  --font-vazir: 'Vazirmatn', Tahoma, sans-serif;
+}
+
 @theme {
+  /* Canonical reference palette */
   --color-ice-white: #E0F7FA;
-  --color-paper: #E0F7FA;
   --color-light-cyan: #B2EBF2;
-  --color-mist: #B2EBF2;
   --color-aqua: #4DD0E1;
   --color-turquoise: #26C6DA;
   --color-deep-teal: #00838F;
-  --color-teal: #00838F;
+  --color-dark-teal: #006064;
+
+  /* Existing site class names mapped to the same exact colors */
+  --color-paper: #E0F7FA;
+  --color-mist: #B2EBF2;
   --color-teal-50: #E0F7FA;
   --color-teal-100: #B2EBF2;
-  --color-dark-teal: #006064;
+  --color-teal: #00838F;
   --color-ink: #006064;
+
   --shadow-soft: 0 24px 70px rgba(0, 96, 100, .12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-vazir);
 }
