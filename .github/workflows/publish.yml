@@ -26,10 +26,11 @@ jobs:
         with:
           enablement: true
 
+      - name: نصب ابزارهای تیلویند
+        run: npm install --no-save --no-package-lock tailwindcss@4.1.11 @tailwindcss/cli@4.1.11
+
       - name: ساخت فایل CSS تیلویند
-        run: |
-          mkdir -p assets
-          npx --yes @tailwindcss/cli@4.1.11 -i ./src/input.css -o ./assets/tailwind.css --minify
+        run: ./node_modules/.bin/tailwindcss -i ./src/input.css -o ./assets/tailwind.css --minify
 
       - name: آماده‌سازی خروجی وب‌سایت
         uses: actions/upload-pages-artifact@v3
