@@ -82,3 +82,11 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--harmony-teal);
 .text-deep-teal, .text-teal { color: #176F66 !important; }
 .text-dark-teal, .text-ink { color: #0B514B !important; }
 .border-light-cyan, .border-turquoise { border-color: #DCEFE8 !important; }
+
+/* Hover accents follow the Harmony Teal used in the reference login screen. */
+.hover\\:bg-deep-teal:hover, .hover\\:bg-teal:hover {
+  background-color: #176F66 !important;
+}
+.hover\\:text-deep-teal:hover, .hover\\:text-teal:hover {
+  color: #176F66 !important;
+}
