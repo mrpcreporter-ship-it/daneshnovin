@@ -42,3 +42,21 @@ html {
 body {
   font-family: var(--font-vazir);
 }
+
+/* Explicit palette utilities used by the uploaded landing-page design */
+@layer utilities {
+  .bg-ice-white { background-color: #E0F7FA; }
+  .bg-light-cyan { background-color: #B2EBF2; }
+  .bg-aqua { background-color: #4DD0E1; }
+  .bg-turquoise { background-color: #26C6DA; }
+  .bg-deep-teal { background-color: #00838F; }
+  .bg-dark-teal { background-color: #006064; }
+  .text-ice-white { color: #E0F7FA; }
+  .text-light-cyan { color: #B2EBF2; }
+  .text-aqua { color: #4DD0E1; }
+  .text-turquoise { color: #26C6DA; }
+  .text-deep-teal { color: #00838F; }
+  .text-dark-teal { color: #006064; }
+  .border-light-cyan { border-color: #B2EBF2; }
+  .border-turquoise { border-color: #26C6DA; }
+}
