@@ -6,10 +6,10 @@
 
 /* Teal Harmony palette shared by every page */
 @theme {
-  --color-ink: #006064;
+  --color-ink: #00838F;
   --color-teal: #00838F;
   --color-aqua: #26C6DA;
   --color-mist: #B2EBF2;
   --color-paper: #E0F7FA;
-  --shadow-soft: 0 24px 70px rgba(0, 96, 100, .12);
+  --shadow-soft: 0 24px 70px rgba(0, 131, 143, .12);
 }
