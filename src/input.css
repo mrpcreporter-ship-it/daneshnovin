@@ -1,4 +1,8 @@
 @import "tailwindcss";
+@source "../index.html";
+@source "../teacher.html";
+@source "../manager.html";
+@source "../deputy.html";
 
 @theme {
   --color-ink: #073b3a;
