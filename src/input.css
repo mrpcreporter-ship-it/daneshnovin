@@ -4,12 +4,13 @@
 @source "../manager.html";
 @source "../deputy.html";
 
-/* Teal Harmony palette from the supplied Tailwind configuration. Deep Teal replaces Dark Teal. */
+/* Exact six-color Teal Harmony palette from the Asal-Farazandeh reference branch. */
 :root {
   --ice-white: #E0F7FA;
   --light-cyan: #B2EBF2;
   --aqua: #4DD0E1;
   --turquoise: #26C6DA;
+  --dark-teal: #006064;
   --deep-teal: #00838F;
   --harmony-teal: #00838F;
   --font-vazir: 'Vazirmatn', Tahoma, sans-serif;
@@ -22,13 +23,13 @@
   --color-aqua: #4DD0E1;
   --color-turquoise: #26C6DA;
   --color-deep-teal: #00838F;
-  --color-dark-teal: #00838F; /* legacy class alias; uses Deep Teal */
+  --color-dark-teal: #006064;
   --color-paper: #E0F7FA;
   --color-mist: #B2EBF2;
   --color-teal-50: #E0F7FA;
   --color-teal-100: #B2EBF2;
   --color-teal: #00838F;
-  --color-ink: #00838F;
+  --color-ink: #006064;
   --shadow-soft: 0 24px 70px rgba(0, 131, 143, .10);
 }
 html { scroll-behavior: smooth; }
@@ -74,13 +75,14 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--harmony-teal);
 .bg-light-cyan, .bg-mist { background-color: #B2EBF2 !important; }
 .bg-aqua { background-color: #4DD0E1 !important; }
 .bg-turquoise { background-color: #26C6DA !important; }
-.bg-deep-teal, .bg-dark-teal, .bg-ink { background-color: #00838F !important; }
+.bg-deep-teal { background-color: #00838F !important; }
+.bg-dark-teal, .bg-ink { background-color: #006064 !important; }
 .text-ice-white { color: #E0F7FA !important; }
 .text-light-cyan, .text-teal-100 { color: #B2EBF2 !important; }
 .text-aqua { color: #4DD0E1 !important; }
 .text-turquoise { color: #26C6DA !important; }
 .text-deep-teal, .text-teal { color: #00838F !important; }
-.text-dark-teal, .text-ink { color: #00838F !important; }
+.text-dark-teal, .text-ink { color: #006064 !important; }
 .border-light-cyan, .border-turquoise { border-color: #B2EBF2 !important; }
 
 /* Hover accents follow the Harmony Teal used in the reference login screen. */
