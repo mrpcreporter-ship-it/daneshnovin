@@ -13,8 +13,7 @@ module.exports = {
 
       colors: {
         'ice-white': '#E0F7FA',
-        // Legacy class name retained for compatibility; uses Deep Teal, not Dark Teal.
-        'dark-teal': '#00838F',
+        'dark-teal': '#006064',
         'deep-teal': '#00838F',
         'turquoise': '#26C6DA',
         'light-cyan': '#B2EBF2',
