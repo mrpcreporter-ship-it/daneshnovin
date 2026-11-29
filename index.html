@@ -9,8 +9,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>body{font-family:'Vazirmatn',sans-serif}.glass{background:rgba(255,255,255,.09);backdrop-filter:blur(14px)}.grid-dots{background-image:radial-gradient(rgba(255,255,255,.17) 1px,transparent 1px);background-size:22px 22px}</style>
-  <link rel="stylesheet" href="assets/tailwind.css?v=teal-harmony-20261128-2">
-  <link rel="stylesheet" href="src/input.css?v=teal-harmony-20261129-1">
+<script>
+tailwind.config = {
+  theme: { extend: { fontFamily: { vazir: ["Vazirmatn", "sans-serif"] }, colors: {
+    "ice-white":"#E0F7FA", "dark-teal":"#00838F", "deep-teal":"#00838F",
+    "turquoise":"#26C6DA", "light-cyan":"#B2EBF2", "aqua":"#4DD0E1",
+    "ink":"#00838F", "paper":"#E0F7FA", "mist":"#B2EBF2",
+    teal: { 50:"#E0F7FA", 100:"#B2EBF2", 200:"#B2EBF2", 300:"#4DD0E1", 400:"#26C6DA", 500:"#00838F", 600:"#00838F", 700:"#00838F", 800:"#00838F", 900:"#00838F", DEFAULT:"#00838F" }
+  }}}
+};
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="src/input.css?v=teal-harmony-20261129">
 </head>
 <body class="min-h-screen bg-[#E0F7FA] text-[#00838F]">
   <header class="bg-ink text-white"><div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5"><a href="index.html" class="flex items-center gap-3"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-aqua font-black text-ink" aria-label="نشان دانش نوین">د</span><span class="text-right"><b class="block text-sm">دانش نوین</b><small class="text-xs text-teal-100">سامانه کارکنان</small></span></a><span class="text-xs text-teal-100">دبیرستان دانش نوین</span></div></header>
